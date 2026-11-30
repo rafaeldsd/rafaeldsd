@@ -1,29 +1,21 @@
-# ⚡ Rafael Dias | Backend & Systems Engineer
+# Rafael Dias
 
-Building high-performance, scalable, and vendor-agnostic network infrastructure.
+**Backend Engineer working with Go** · Aveiro, Portugal
 
-## 🚀 Current Focus
-Currently at **Altice Labs**, architecting the **Broadband Access Abstraction (BAA)** layer. I focus on modernizing legacy infrastructure by building high-concurrency microservices in **Go**. My daily work revolves around carrier-grade reliability, container orchestration, and enabling multi-vendor hardware interoperability via standardized protocols.
+I work at Altice Labs on multi-vendor management of telecom network equipment, using Go and NETCONF/YANG.
 
-## 🛠️ Core Tech Stack
-* **Languages:** Go (Golang), Java (Spring Boot), Python, SQL (PostgreSQL).
-* **Infrastructure & Cloud:** Docker, Kubernetes.
-* **Protocols & Architecture:** NETCONF, YANG, REST API, Microservices.
-* **AI & Machine Learning:** TensorFlow, Keras.
+## Stack
+Go · NETCONF/YANG · REST APIs · Docker · Linux · Git · PostgreSQL
 
-## 💡 Engineering Highlights
-* **Distributed Cloud File Manager:** Engineered a Spring Boot microservices architecture, fully containerized and orchestrated with Docker and Kubernetes for automated scalability.
-* **V2X Medical Emergency System:** Architected a real-time full-stack communication system (React/Flask) to aggressively reduce latency in vehicular safety and multimedia alerts.
-* **Intel Image Classification:** Developed and trained robust Deep Learning models (ResNet50, VGG16) achieving high precision in complex categorization.
+Also used: Python (Flask, TensorFlow), Java (Spring Boot), PHP (Laravel), React
 
-## 🧠 Academic Foundation
-* **Master in Computer and Telematics Engineering** — Universidade de Aveiro (Grade: 17/20)
-* **Dissertation:** Reinforcement Learning Applied to Board Games.
+## Selected projects
+- **[File management service](https://github.com/rafaeldsd/EGS-Project/tree/HEAD/fileManager)** - my part of a four-person university project: REST API in Java 17 and Spring Boot with MySQL, Docker and Kubernetes.
+- **Reinforcement learning agent for Checkers** (MSc dissertation, 17/20) - custom OpenAI Gym environment and a Double DQN agent in TensorFlow; 80% win rate against a random opponent.
+- **Emergency vehicle notification (V2X)** - bachelor's project in a team of five; with one teammate, built the full-stack web app showing CAM/DENM messages and vehicles on a live map.
 
-## 📈 Beyond the Terminal
-Building scalable systems requires the same discipline as my life outside the screen.
-* **Interests:** Soccer (Team Dynamics), Marathon Running (Extreme Discipline), Poker (Risk & Strategy), Snowboarding.
+## Education
+MSc in Computer and Telematics Engineering, University of Aveiro (2024)
 
-## 📫 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaeldsdias/)
-* **Email:** rafaelsdias.tech@gmail.com
+## Contact
+[LinkedIn](https://www.linkedin.com/in/rafaeldsdias/) · rafaelsdias.tech@gmail.com
